@@ -1,1 +1,1 @@
-* [Home 2](http:://www.google.com)
+* [Home 2](https:://www.google.com)
