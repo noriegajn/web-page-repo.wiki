@@ -1,2 +1,2 @@
-[Home](www.google.com)
-[Getting Started](www.google.com)
+* [Home](www.google.com)
+* [Getting Started](www.google.com)
